@@ -1,0 +1,26 @@
+# name = input("what's your name? ")
+#  -------- write to file----------------
+# file = open('names.txt', 'a')
+# file.write(f"{name} \n")
+# file.close()
+
+# with open('names.txt', 'a') as file:
+#     file.write(f"{name} \n")
+    
+    # ------------ read from file --------
+    
+# with open('names.txt', 'r') as file:
+#     for line in file:
+#         print('hello, ', line.rstrip())
+    # lines = file.readlines()
+    
+# for line in lines:
+#     print('hello, ', line, end='')
+names = []
+
+with open('names.txt') as file:
+    for line in file:
+        names.append(line.rstrip())
+        
+for name in sorted(names):
+    print(f'hello, {name}')
